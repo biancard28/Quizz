@@ -17,5 +17,6 @@ class Pergunta extends Model
         'resposta_correta',
         'imagem',
         'pontos',
+
     ];
 }

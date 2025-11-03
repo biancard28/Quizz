@@ -17,7 +17,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Scar',
             'opcao_d' => 'Nala',
             'resposta_correta' => 'B',
-            'cor_fundo' => '#FFA500', // laranja/amarelo
             'pontos' => 1,
         ]);
 
@@ -28,7 +27,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Rainha Má',
             'opcao_d' => 'Cruella',
             'resposta_correta' => 'A',
-            'cor_fundo' => '#1E90FF', // azul oceano
             'pontos' => 1,
         ]);
 
@@ -39,7 +37,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Rex',
             'opcao_d' => 'Sr. Cabeça de Batata',
             'resposta_correta' => 'B',
-            'cor_fundo' => '#FFD700', // amarelo
             'pontos' => 1,
         ]);
 
@@ -50,7 +47,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Aurora',
             'opcao_d' => 'Bela',
             'resposta_correta' => 'A',
-            'cor_fundo' => '#87CEFA', // azul gelado
             'pontos' => 1,
         ]);
 
@@ -61,7 +57,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Procurando Nemo',
             'opcao_d' => 'Cinderela',
             'resposta_correta' => 'C',
-            'cor_fundo' => '#20B2AA', // azul/turquesa
             'pontos' => 1,
         ]);
 
@@ -72,7 +67,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Bela',
             'opcao_d' => 'Tiana',
             'resposta_correta' => 'B',
-            'cor_fundo' => '#8A2BE2', // roxo
             'pontos' => 1,
         ]);
 
@@ -83,7 +77,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Sete',
             'opcao_d' => 'Oito',
             'resposta_correta' => 'C',
-            'cor_fundo' => '#FFB6C1', // rosa
             'pontos' => 1,
         ]);
 
@@ -94,7 +87,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'R2-D2',
             'opcao_d' => 'BB-8',
             'resposta_correta' => 'B',
-            'cor_fundo' => '#D3D3D3', // cinza
             'pontos' => 1,
         ]);
 
@@ -105,7 +97,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Kevin',
             'opcao_d' => 'Doug',
             'resposta_correta' => 'B',
-            'cor_fundo' => '#FFA07A', // laranja balões
             'pontos' => 1,
         ]);
 
@@ -116,7 +107,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Aurora',
             'opcao_d' => 'Merida',
             'resposta_correta' => 'A',
-            'cor_fundo' => '#32CD32', // verde
             'pontos' => 1,
         ]);
 
@@ -127,7 +117,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Invisibilidade e campo de força',
             'opcao_d' => 'Velocidade',
             'resposta_correta' => 'C',
-            'cor_fundo' => '#FF4500', // vermelho vibrante
             'pontos' => 1,
         ]);
 
@@ -138,7 +127,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Olaf',
             'opcao_d' => 'Mushu',
             'resposta_correta' => 'A',
-            'cor_fundo' => '#ADFF2F', // verde claro
             'pontos' => 1,
         ]);
 
@@ -149,7 +137,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Zeus',
             'opcao_d' => 'Tui',
             'resposta_correta' => 'A',
-            'cor_fundo' => '#1E90FF', // azul oceano
             'pontos' => 1,
         ]);
 
@@ -160,7 +147,6 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Carros',
             'opcao_d' => 'Valente',
             'resposta_correta' => 'B',
-            'cor_fundo' => '#FF6347', // vermelho/laranja
             'pontos' => 1,
         ]);
 
@@ -171,7 +157,57 @@ class PerguntasSeeder extends Seeder
             'opcao_c' => 'Dory',
             'opcao_d' => 'Coral',
             'resposta_correta' => 'C',
-            'cor_fundo' => '#00BFFF', // azul oceano
+            'pontos' => 1,
+        ]);
+
+        // 🌟 Novas perguntas
+        Pergunta::create([
+            'texto' => 'Em "Encanto", qual é o nome da protagonista sem poderes mágicos?',
+            'opcao_a' => 'Isabela',
+            'opcao_b' => 'Mirabel',
+            'opcao_c' => 'Luisa',
+            'opcao_d' => 'Dolores',
+            'resposta_correta' => 'B',
+            'pontos' => 1,
+        ]);
+
+        Pergunta::create([
+            'texto' => 'Em "Divertida Mente", qual é a emoção que comanda Riley no início do filme?',
+            'opcao_a' => 'Raiva',
+            'opcao_b' => 'Medo',
+            'opcao_c' => 'Alegria',
+            'opcao_d' => 'Tristeza',
+            'resposta_correta' => 'C',
+            'pontos' => 1,
+        ]);
+
+        Pergunta::create([
+            'texto' => 'Qual é o nome do carro vermelho protagonista de "Carros"?',
+            'opcao_a' => 'Mate',
+            'opcao_b' => 'Relâmpago McQueen',
+            'opcao_c' => 'Doc Hudson',
+            'opcao_d' => 'Sally',
+            'resposta_correta' => 'B',
+            'pontos' => 1,
+        ]);
+
+        Pergunta::create([
+            'texto' => 'Em "Zootopia", qual é a profissão da coelha Judy Hopps?',
+            'opcao_a' => 'Chef de cozinha',
+            'opcao_b' => 'Policial',
+            'opcao_c' => 'Cantora',
+            'opcao_d' => 'Jornalista',
+            'resposta_correta' => 'B',
+            'pontos' => 1,
+        ]);
+
+        Pergunta::create([
+            'texto' => 'Qual é o nome da princesa arqueira do filme "Valente"?',
+            'opcao_a' => 'Merida',
+            'opcao_b' => 'Anna',
+            'opcao_c' => 'Rapunzel',
+            'opcao_d' => 'Moana',
+            'resposta_correta' => 'A',
             'pontos' => 1,
         ]);
     }
